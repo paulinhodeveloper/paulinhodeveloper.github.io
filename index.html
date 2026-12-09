@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Schibsted+Grotesk:wght@400;500;700;800&display=swap">
-  <link rel="stylesheet" href="assets/css/styles.css?v=4">
+  <link rel="stylesheet" href="assets/css/styles.css?v=5">
   <script>
     (() => {
       try {
@@ -27,7 +27,7 @@
       } catch {}
     })();
   </script>
-  <script src="assets/js/main.js?v=4" defer></script>
+  <script src="assets/js/main.js?v=5" defer></script>
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -120,12 +120,15 @@
           <div class="timeline__content">
             <h3 class="timeline__role">Analista Desenvolvedor Fullstack</h3>
             <p class="timeline__org">Data Company, Joinville/SC</p>
-            <p>Desenvolvimento e qualidade da Central de Atendimento, uma plataforma multiempresa com chamados, chat por WhatsApp, kanban, SLA e relatórios.</p>
+            <p>Desenvolvo e cuido da qualidade da Central de Atendimento, uma plataforma SaaS multiempresa com chamados, chat por WhatsApp, kanban, SLA, base de conhecimento e relatórios.</p>
             <ul class="timeline__points">
-              <li>Suíte E2E com Playwright e Page Object Model, com mais de 30 módulos</li>
-              <li>Testes de controle de acesso: RBAC, políticas de acesso e isolamento entre empresas</li>
-              <li>Testes de carga com k6 e JMeter, testes de API com Postman</li>
-              <li>Testes unitários com Jest e Vitest, com meta de cobertura e lint como critério de aprovação</li>
+              <li>Automação de testes E2E com Playwright e TypeScript, no padrão Page Object Model, com mais de 30 módulos cobrindo chamados, chat, kanban, relatórios e a versão mobile</li>
+              <li>Testes de segurança e controle de acesso: RBAC, políticas de acesso e isolamento de dados entre empresas</li>
+              <li>Testes de carga, performance e estresse com k6 e JMeter</li>
+              <li>Testes de API REST com Postman</li>
+              <li>Testes unitários com Jest no backend e Vitest no frontend, com cobertura mínima e lint como critério de aprovação</li>
+              <li>Mocks de serviços externos, como o gateway de WhatsApp, para testes isolados e reproduzíveis</li>
+              <li>Stack: Vue 3, TypeScript, NestJS, PostgreSQL, Redis e Docker</li>
             </ul>
           </div>
         </li>
@@ -134,7 +137,13 @@
           <div class="timeline__content">
             <h3 class="timeline__role">Analista de Suporte de Sistemas Pleno</h3>
             <p class="timeline__org">Data Company, Joinville/SC</p>
-            <p>Suporte a sistemas de gestão empresarial, análise de incidentes e consultas em Firebird e SQL.</p>
+            <p>Suporte a empresas clientes que usam o sistema de gestão empresarial (ERP) da Data Company. Foi o contato com os problemas reais dos usuários que me levou para o desenvolvimento e a qualidade do produto.</p>
+            <ul class="timeline__points">
+              <li>Análise e tratamento de incidentes, da abertura até a solução</li>
+              <li>Investigação de falhas e encaminhamento ao desenvolvimento com as informações para a correção</li>
+              <li>Consultas, ajustes e manutenção de dados em Firebird e SQL</li>
+              <li>Orientação aos usuários sobre o uso do sistema</li>
+            </ul>
           </div>
         </li>
         <li class="timeline__item">
@@ -142,7 +151,13 @@
           <div class="timeline__content">
             <h3 class="timeline__role">Analista de Suporte de TI</h3>
             <p class="timeline__org">SWLTEC Soluções em TI, Joinville/SC</p>
-            <p>Suporte em hardware, software e redes, gestão de acessos e rotinas de backup.</p>
+            <p>Suporte de TI a empresas clientes, com foco em disponibilidade e segurança do ambiente.</p>
+            <ul class="timeline__points">
+              <li>Diagnóstico e solução de problemas em hardware, software e redes</li>
+              <li>Gestão de acessos de usuários conforme políticas de segurança da informação</li>
+              <li>Rotinas de backup e recuperação de dados</li>
+              <li>Atendimento a usuários, presencial e remoto</li>
+            </ul>
           </div>
         </li>
         <li class="timeline__item">
@@ -150,23 +165,53 @@
           <div class="timeline__content">
             <h3 class="timeline__role">Analista Desenvolvedor C# Júnior</h3>
             <p class="timeline__org">NDD Tech, remoto</p>
-            <p>Integrações REST e SOAP com webservices de prefeituras para emissão de NFS-e, correção de bugs e validação de regras fiscais junto aos times de QA e suporte.</p>
+            <p>Desenvolvimento no produto de Nota Fiscal de Serviço Eletrônica (NFS-e), integrado aos webservices de prefeituras de todo o país.</p>
+            <ul class="timeline__points">
+              <li>Desenvolvimento e manutenção em C# e .NET de integrações REST e SOAP para emissão de NFS-e</li>
+              <li>Análise e correção de bugs, com validação de regras fiscais e de negócio</li>
+              <li>Trabalho junto aos times de QA e suporte na resolução de incidentes e na melhoria da qualidade do produto</li>
+            </ul>
           </div>
         </li>
         <li class="timeline__item">
           <p class="timeline__date"><time datetime="2020-09">set 2020</time> a <time datetime="2021-08">ago 2021</time></p>
           <div class="timeline__content">
-            <h3 class="timeline__role">Analista de Testes Júnior</h3>
+            <h3 class="timeline__role">Analista de Testes Júnior (QA)</h3>
             <p class="timeline__org">NDD Tech, Lages/SC</p>
-            <p>Casos de teste e testes funcionais, exploratórios, de regressão e de integração no produto de NFS-e. Testes de API com SoapUI e reporte de bugs ao time de desenvolvimento.</p>
+            <p>Testes no produto de NFS-e, em aplicações Web e Windows Forms integradas aos webservices das prefeituras.</p>
+            <ul class="timeline__points">
+              <li>Criação e execução de casos de teste</li>
+              <li>Testes manuais funcionais, exploratórios, de regressão e de integração</li>
+              <li>Testes de API REST e SOAP com SoapUI, com validação de regras fiscais e de negócio</li>
+              <li>Validação de dados com consultas SQL em SQL Server e Oracle</li>
+              <li>Registro e acompanhamento de bugs com o time de desenvolvimento e participação na melhoria do processo de qualidade</li>
+            </ul>
           </div>
         </li>
         <li class="timeline__item">
-          <p class="timeline__date"><time datetime="2013">2013</time> a <time datetime="2020-09">set 2020</time></p>
+          <p class="timeline__date"><time datetime="2018-11">nov 2018</time> a <time datetime="2020-09">set 2020</time></p>
           <div class="timeline__content">
-            <h3 class="timeline__role">Suporte técnico e de sistemas</h3>
-            <p class="timeline__org">NDD Tech, SOFTECSUL, BRASTRAZ e VLNET</p>
-            <p>Suporte a ERP e ao produto de NFS-e, consultas SQL e reporte de defeitos ao desenvolvimento.</p>
+            <h3 class="timeline__role">Analista de Suporte Júnior</h3>
+            <p class="timeline__org">NDD Tech, Lages/SC</p>
+            <p>Suporte a grandes empresas de todo o Brasil no produto de NFS-e. Foi aqui que conheci o produto pelo lado do cliente e entrei para a área de QA.</p>
+            <ul class="timeline__points">
+              <li>Atendimento remoto e suporte de alto nível em soluções fiscais</li>
+              <li>Diagnóstico de erros com consultas SQL e análise de logs e integrações</li>
+              <li>Reporte de bugs ao desenvolvimento, com a descrição do problema e os passos para reproduzir</li>
+              <li>Acompanhamento de integrações e melhorias nos processos de atendimento</li>
+            </ul>
+          </div>
+        </li>
+        <li class="timeline__item">
+          <p class="timeline__date"><time datetime="2013">2013</time> a <time datetime="2018-10">out 2018</time></p>
+          <div class="timeline__content">
+            <h3 class="timeline__role">Suporte técnico e de ERP</h3>
+            <p class="timeline__org">SOFTECSUL, BRASTRAZ e VLNET</p>
+            <p>Onde comecei na tecnologia: manutenção de computadores e, depois, suporte avançado a sistemas ERP.</p>
+            <ul class="timeline__points">
+              <li>Analista de Suporte Sênior na SOFTECSUL: suporte a ERP para clientes corporativos, implantação de melhorias, análise de integrações e treinamento de usuários</li>
+              <li>Técnico de Informática na BRASTRAZ e na VLNET: diagnóstico e manutenção de hardware, software e redes, instalação de sistemas e atendimento presencial e remoto</li>
+            </ul>
           </div>
         </li>
       </ol>

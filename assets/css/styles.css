@@ -741,7 +741,7 @@ a:hover {
   .actions,
   .hero__lead,
   .runner,
-  .section--contact,
+  .section.section--contact,
   .site-footer {
     display: none;
   }
